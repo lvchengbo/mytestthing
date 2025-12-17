@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "mytestthing"
+  site-url: "https://lvchengbo.github.io/mytestthing"
+  description: "just a test"
+  repo-branch: main
+  repo-url: "https://github.com/lvchengbo/mytestthing"
